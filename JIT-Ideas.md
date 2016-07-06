@@ -60,6 +60,8 @@ Maximum call stack size
 
 Javascript limits the maximum stack depth to a few thousand calls. To avoid running into a "call stack size exceeded" exception we will have to limit our call depth. Every send and return needs to increment/decrement a global counter and trigger an interrupt (return to the main loop).
 
+Another idea would be to use continuation-passing style (CPS), but the resulting code is not very readable so I'd rather avoid that. See this [tutorial](http://lisperator.net/pltut/) for a good explanation.
+
 Examples
 ========
 
