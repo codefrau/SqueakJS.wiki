@@ -1,3 +1,5 @@
+_**Update March, 2021**: More concrete thoughts and some experimental [JIT mockups](https://squeak.js.org/docs/jit.md.html)._
+
 Not sure how to best collaborate on ideas -- maybe just edit this.
 Especially the example code section: once we're happy with it, we can build a JIT to produce it.
 
